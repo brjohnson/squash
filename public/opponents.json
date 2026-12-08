@@ -1,0 +1,286 @@
+{
+  "updated": "2026-12-08",
+  "players": [
+    {
+      "id": 453319,
+      "name": "James Bright",
+      "shortName": "James B.",
+      "profileUrl": "https://clublocker.com/users/453319/home",
+      "ratings": [
+        {
+          "date": "2025-12-31",
+          "rating": 3.735568,
+          "source": "ranking period snapshot"
+        },
+        {
+          "date": "2026-01-31",
+          "rating": 3.72896,
+          "source": "ranking period snapshot"
+        },
+        {
+          "date": "2026-02-28",
+          "rating": 3.733446,
+          "source": "ranking period snapshot"
+        },
+        {
+          "date": "2026-03-31",
+          "rating": 3.681129,
+          "source": "ranking period snapshot"
+        },
+        {
+          "date": "2026-04-30",
+          "rating": 3.684552,
+          "source": "ranking period snapshot"
+        },
+        {
+          "date": "2026-05-31",
+          "rating": 3.687615,
+          "source": "ranking period snapshot"
+        },
+        {
+          "date": "2026-06-30",
+          "rating": 3.699717,
+          "source": "ranking period snapshot"
+        },
+        {
+          "date": "2026-07-31",
+          "rating": 3.669683,
+          "source": "ranking period snapshot"
+        },
+        {
+          "date": "2026-08-31",
+          "rating": 3.718828,
+          "source": "ranking period snapshot"
+        },
+        {
+          "date": "2026-09-30",
+          "rating": 3.729438,
+          "source": "ranking period snapshot"
+        },
+        {
+          "date": "2026-10-31",
+          "rating": 3.795097,
+          "source": "ranking period snapshot"
+        },
+        {
+          "date": "2026-11-18",
+          "rating": 3.852974,
+          "source": "match record"
+        },
+        {
+          "date": "2026-11-30",
+          "rating": 3.833874,
+          "source": "ranking period snapshot"
+        },
+        {
+          "date": "2026-12-06",
+          "rating": 3.851119,
+          "source": "ranking period snapshot"
+        },
+        {
+          "date": "2026-12-08",
+          "rating": 3.852974
+        }
+      ]
+    },
+    {
+      "id": 485503,
+      "name": "Clinton Cowley",
+      "shortName": "Clinton C.",
+      "profileUrl": "https://clublocker.com/users/485503/home",
+      "ratings": [
+        {
+          "date": "2026-05-31",
+          "rating": 3.441484,
+          "source": "ranking period snapshot"
+        },
+        {
+          "date": "2026-06-30",
+          "rating": 3.425999,
+          "source": "ranking period snapshot"
+        },
+        {
+          "date": "2026-07-31",
+          "rating": 3.45084,
+          "source": "ranking period snapshot"
+        },
+        {
+          "date": "2026-08-31",
+          "rating": 3.477063,
+          "source": "ranking period snapshot"
+        },
+        {
+          "date": "2026-09-30",
+          "rating": 3.504253,
+          "source": "ranking period snapshot"
+        },
+        {
+          "date": "2026-10-31",
+          "rating": 3.451733,
+          "source": "ranking period snapshot"
+        },
+        {
+          "date": "2026-11-29",
+          "rating": 3.461328,
+          "source": "match record"
+        },
+        {
+          "date": "2026-11-30",
+          "rating": 3.435726,
+          "source": "ranking period snapshot"
+        },
+        {
+          "date": "2026-12-06",
+          "rating": 3.457809,
+          "source": "ranking period snapshot"
+        },
+        {
+          "date": "2026-12-08",
+          "rating": 3.461328
+        }
+      ]
+    },
+    {
+      "id": 584966,
+      "name": "Jared Levitt",
+      "shortName": "Jared L.",
+      "profileUrl": "https://clublocker.com/users/584966/home",
+      "ratings": [
+        {
+          "date": "2026-10-30",
+          "rating": 3.429596,
+          "source": "match record"
+        },
+        {
+          "date": "2026-11-13",
+          "rating": 3.429596,
+          "source": "match record"
+        },
+        {
+          "date": "2026-11-28",
+          "rating": 3.429596,
+          "source": "match record"
+        },
+        {
+          "date": "2026-11-30",
+          "rating": 3.400003,
+          "source": "ranking period snapshot"
+        },
+        {
+          "date": "2026-12-06",
+          "rating": 3.425948,
+          "source": "ranking period snapshot"
+        },
+        {
+          "date": "2026-12-08",
+          "rating": 3.429596
+        }
+      ]
+    },
+    {
+      "id": 586000,
+      "name": "Austin Fry",
+      "shortName": "Austin F.",
+      "profileUrl": "https://clublocker.com/users/586000/home",
+      "ratings": [
+        {
+          "date": "2026-11-03",
+          "rating": 3.12853,
+          "source": "match record"
+        },
+        {
+          "date": "2026-11-05",
+          "rating": 3.12853,
+          "source": "match record"
+        },
+        {
+          "date": "2026-11-11",
+          "rating": 3.12853,
+          "source": "match record"
+        },
+        {
+          "date": "2026-11-14",
+          "rating": 3.12853,
+          "source": "match record"
+        },
+        {
+          "date": "2026-11-17",
+          "rating": 3.12853,
+          "source": "match record"
+        },
+        {
+          "date": "2026-11-30",
+          "rating": 3.12853,
+          "source": "match record"
+        },
+        {
+          "date": "2026-12-04",
+          "rating": 3.12853,
+          "source": "match record"
+        },
+        {
+          "date": "2026-12-06",
+          "rating": 3.124263,
+          "source": "ranking period snapshot"
+        },
+        {
+          "date": "2026-12-08",
+          "rating": 3.12853
+        }
+      ]
+    },
+    {
+      "id": 580606,
+      "name": "Madison Dwyer",
+      "shortName": "Madison D.",
+      "profileUrl": "https://clublocker.com/users/580606/home",
+      "ratings": [
+        {
+          "date": "2026-09-30",
+          "rating": 2.095706,
+          "source": "ranking period snapshot"
+        },
+        {
+          "date": "2026-10-28",
+          "rating": 2.289498,
+          "source": "match record"
+        },
+        {
+          "date": "2026-10-31",
+          "rating": 2.004547,
+          "source": "ranking period snapshot"
+        },
+        {
+          "date": "2026-11-30",
+          "rating": 2.251494,
+          "source": "ranking period snapshot"
+        },
+        {
+          "date": "2026-12-06",
+          "rating": 2.279917,
+          "source": "ranking period snapshot"
+        },
+        {
+          "date": "2026-12-08",
+          "rating": 2.289498
+        }
+      ]
+    },
+    {
+      "id": 578867,
+      "name": "Christopher Pathman",
+      "shortName": "Christopher P.",
+      "profileUrl": "https://clublocker.com/users/578867/home",
+      "unrated": true,
+      "ratings": []
+    },
+    {
+      "id": 585626,
+      "name": "Anthony Terrizzi",
+      "shortName": "Anthony T.",
+      "profileUrl": "https://clublocker.com/users/585626/home",
+      "unrated": true,
+      "ratings": []
+    }
+  ]
+}
