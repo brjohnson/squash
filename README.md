@@ -1,8 +1,11 @@
 # Squash rating tracker
 
-[Live dashboard](https://squash.barrettjohnson.me)
+After many years of being frustrated with the insanity required to play tennis in NYC, I'm trying out squash — and built [a mini site](https://squash.barrettjohnson.me) to keep track of my rating. Squash has a very [interesting and precise rating algorithm](https://squashmagazine.com/2021/11/the-ratings-game-an-analysis-of-us-squash-ratings/) that lends itself well to visualization and data obsessions.
 
-After many years of tennis I'm trying out squash and built this site to keep track of my rating. Squash has a very [interesting and precise rating algorithm](https://squashmagazine.com/2021/11/the-ratings-game-an-analysis-of-us-squash-ratings/) that lends itself well to visualization and data obsessing.
+<figure>
+  <img src="https://squashmagazine.com/wp-content/uploads/2021/11/Chart-2.png" alt="Squash rating impact on winning chances" width="600">
+  <figcaption><em>Squash ratings: part art, part science</em></figcaption>
+</figure>
 
 ## What it does
 
