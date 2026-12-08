@@ -1,0 +1,32 @@
+name: Club Locker browser diagnostic
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: pip install playwright
+      - run: playwright install --with-deps chromium
+      - name: Inspect rendered login form
+        env:
+          CLUBLOCKER_USERNAME: ${{ secrets.CLUBLOCKER_USERNAME }}
+          CLUBLOCKER_PASSWORD: ${{ secrets.CLUBLOCKER_PASSWORD }}
+        run: |
+          python - <<'PY'
+          import os
+          from playwright.sync_api import sync_playwright
+          with sync_playwright() as p:
+              browser = p.chromium.launch()
+              page = browser.new_page()
+              page.goto("https://clublocker.com/login", wait_until="domcontentloaded", timeout=45000)
+              page.wait_for_timeout(5000)
+              print("Username secret configured:", bool(os.getenv("CLUBLOCKER_USERNAME")))
+              print("Password secret configured:", bool(os.getenv("CLUBLOCKER_PASSWORD")))
+              print("Password field visible:", page.locator('input[type=password]:visible').count() > 0)
+              print("Verification widget present:", page.locator('iframe[src*="challenges.cloudflare.com"], .cf-turnstile, iframe[src*="captcha"]').count() > 0)
+              print("No credentials submitted; no verification bypass attempted.")
+              browser.close()
+          PY
