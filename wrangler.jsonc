@@ -1,5 +1,5 @@
 {
-  "name": "squash-tracker",
-  "compatibility_date": "2026-12-01",
-  "assets": {"directory": "./public"}
+ "name":"squash",
+ "compatibility_date":"2026-12-01",
+ "assets":{"directory":"./public"}
 }
