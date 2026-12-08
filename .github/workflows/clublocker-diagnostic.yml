@@ -12,7 +12,7 @@ jobs:
         run: |
           python - <<'PY'
           import urllib.request, urllib.error
-          url = "https://api.ussquash.com/clublocker_login"
+          url = "https://clublocker.com/"
           try:
               with urllib.request.urlopen(url, timeout=30) as response:
                   status = response.status
@@ -23,6 +23,7 @@ jobs:
               body = response.read(2000000).decode("utf-8", "replace").lower()
               challenge = response.headers.get("cf-mitigated", "") == "challenge"
           print("HTTP status:", status)
+          print("Note: client-rendered forms may not appear in raw HTML.")
           print("Cloudflare challenge header:", challenge)
           print("Turnstile markup present:", any(x in body for x in ("cf-turnstile", "challenges.cloudflare.com", "turnstile.render")))
           print("CAPTCHA markup present:", "captcha" in body)
