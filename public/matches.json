@@ -23,7 +23,9 @@
         5
       ]
     ],
-    "type": "Other"
+    "type": "Other",
+    "opponentId": 586000,
+    "profileUrl": "https://clublocker.com/users/586000/home"
   },
   {
     "id": 4058955,
@@ -45,7 +47,9 @@
         1
       ]
     ],
-    "type": "Box"
+    "type": "Box",
+    "opponentId": 578867,
+    "profileUrl": "https://clublocker.com/users/578867/home"
   },
   {
     "id": 4052742,
@@ -71,7 +75,9 @@
         11
       ]
     ],
-    "type": "Other"
+    "type": "Other",
+    "opponentId": 586000,
+    "profileUrl": "https://clublocker.com/users/586000/home"
   },
   {
     "id": 4051450,
@@ -97,7 +103,9 @@
         11
       ]
     ],
-    "type": "Box"
+    "type": "Box",
+    "opponentId": 485503,
+    "profileUrl": "https://clublocker.com/users/485503/home"
   },
   {
     "id": 4050960,
@@ -123,7 +131,9 @@
         11
       ]
     ],
-    "type": "Other"
+    "type": "Other",
+    "opponentId": 584966,
+    "profileUrl": "https://clublocker.com/users/584966/home"
   },
   {
     "id": 4050959,
@@ -149,7 +159,9 @@
         7
       ]
     ],
-    "type": "Other"
+    "type": "Other",
+    "opponentId": 584966,
+    "profileUrl": "https://clublocker.com/users/584966/home"
   },
   {
     "id": 4036301,
@@ -171,7 +183,9 @@
         11
       ]
     ],
-    "type": "Other"
+    "type": "Other",
+    "opponentId": 453319,
+    "profileUrl": "https://clublocker.com/users/453319/home"
   },
   {
     "id": 4034073,
@@ -201,7 +215,9 @@
         11
       ]
     ],
-    "type": "Other"
+    "type": "Other",
+    "opponentId": 586000,
+    "profileUrl": "https://clublocker.com/users/586000/home"
   },
   {
     "id": 4029359,
@@ -231,7 +247,9 @@
         8
       ]
     ],
-    "type": "Other"
+    "type": "Other",
+    "opponentId": 586000,
+    "profileUrl": "https://clublocker.com/users/586000/home"
   },
   {
     "id": 4028349,
@@ -253,7 +271,9 @@
         12
       ]
     ],
-    "type": "Other"
+    "type": "Other",
+    "opponentId": 584966,
+    "profileUrl": "https://clublocker.com/users/584966/home"
   },
   {
     "id": 4026146,
@@ -283,7 +303,9 @@
         7
       ]
     ],
-    "type": "Other"
+    "type": "Other",
+    "opponentId": 586000,
+    "profileUrl": "https://clublocker.com/users/586000/home"
   },
   {
     "id": 4020052,
@@ -305,7 +327,9 @@
         7
       ]
     ],
-    "type": "Box"
+    "type": "Box",
+    "opponentId": 585626,
+    "profileUrl": "https://clublocker.com/users/585626/home"
   },
   {
     "id": 4019284,
@@ -335,7 +359,9 @@
         11
       ]
     ],
-    "type": "Other"
+    "type": "Other",
+    "opponentId": 586000,
+    "profileUrl": "https://clublocker.com/users/586000/home"
   },
   {
     "id": 4016624,
@@ -365,7 +391,9 @@
         11
       ]
     ],
-    "type": "Other"
+    "type": "Other",
+    "opponentId": 586000,
+    "profileUrl": "https://clublocker.com/users/586000/home"
   },
   {
     "id": 4012233,
@@ -387,7 +415,9 @@
         11
       ]
     ],
-    "type": "Other"
+    "type": "Other",
+    "opponentId": 584966,
+    "profileUrl": "https://clublocker.com/users/584966/home"
   },
   {
     "id": 4010457,
@@ -409,6 +439,8 @@
         10
       ]
     ],
-    "type": "Box"
+    "type": "Box",
+    "opponentId": 580606,
+    "profileUrl": "https://clublocker.com/users/580606/home"
   }
 ]
