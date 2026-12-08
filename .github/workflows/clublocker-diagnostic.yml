@@ -12,7 +12,7 @@ jobs:
         run: |
           python - <<'PY'
           import urllib.request, urllib.error
-          url = "https://clublocker.com/"
+          url = "https://clublocker.com/login"
           try:
               with urllib.request.urlopen(url, timeout=30) as response:
                   status = response.status
