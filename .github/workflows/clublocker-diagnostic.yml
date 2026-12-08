@@ -1,0 +1,31 @@
+name: Club Locker login diagnostic
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Inspect login page without submitting credentials
+        run: |
+          python - <<'PY'
+          import urllib.request, urllib.error
+          url = "https://api.ussquash.com/clublocker_login"
+          try:
+              with urllib.request.urlopen(url, timeout=30) as response:
+                  status = response.status
+                  body = response.read(2000000).decode("utf-8", "replace").lower()
+                  challenge = response.headers.get("cf-mitigated", "") == "challenge"
+          except urllib.error.HTTPError as response:
+              status = response.code
+              body = response.read(2000000).decode("utf-8", "replace").lower()
+              challenge = response.headers.get("cf-mitigated", "") == "challenge"
+          print("HTTP status:", status)
+          print("Cloudflare challenge header:", challenge)
+          print("Turnstile markup present:", any(x in body for x in ("cf-turnstile", "challenges.cloudflare.com", "turnstile.render")))
+          print("CAPTCHA markup present:", "captcha" in body)
+          print("Login form present:", "<form" in body and "password" in body)
+          print("No credentials submitted; no match data modified.")
+          PY
