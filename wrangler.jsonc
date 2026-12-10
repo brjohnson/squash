@@ -8,5 +8,6 @@
       "/api/refresh"
     ]
   },
-  "main": "worker.js"
+  "main": "worker.js",
+  "previews": {}
 }
