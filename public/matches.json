@@ -1,5 +1,33 @@
 [
   {
+    "id": 4069112,
+    "date": "2026-12-11",
+    "opponent": "Austin F.",
+    "rating": null,
+    "win": false,
+    "games": [
+      [
+        11,
+        13
+      ],
+      [
+        11,
+        8
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        8,
+        11
+      ]
+    ],
+    "type": "Other",
+    "opponentId": 586000,
+    "profileUrl": "https://clublocker.com/users/586000/home"
+  },
+  {
     "id": 4059221,
     "date": "2026-12-04",
     "opponent": "Austin F.",
